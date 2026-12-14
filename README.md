@@ -42,8 +42,7 @@ curl -X POST http://localhost:8000/query \
 
 ## Results
 - Query latency: <2s
-- Retrieval accuracy: [if you measured]
-- Supports: [number] documents, [number] languages
+- Supports: 2 languages
 
 ## Production Considerations
 - Pinecone for scalable vector storage
